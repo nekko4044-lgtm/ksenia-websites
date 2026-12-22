@@ -1,0 +1,8 @@
+*-install.log
+*-build.log
+**/node_modules/
+**/.next/
+**/out/
+**/.vercel/
+**/tsconfig.tsbuildinfo
+**/.DS_Store

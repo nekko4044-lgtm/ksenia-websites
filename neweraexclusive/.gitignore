@@ -1,0 +1,21 @@
+node_modules/
+.next/
+.env*
+*.mp4
+*.mov
+
+# Full-resolution originals kept locally after web optimization
+source-assets/
+
+out/
+
+# Internal project context (confidential)
+CLAUDE.md
+
+# Local Netlify folder
+.netlify/
+.vercel
+
+# Catalog background videos are required production assets
+!public/videos/hero-desktop.mp4
+!public/videos/hero-mobile-lite.mp4
